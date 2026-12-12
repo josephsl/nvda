@@ -7,7 +7,7 @@
 """App module for PuTTY"""
 
 import oleacc  # noqa: I001
-from NVDAObjects.behaviors import KeyboardHandlerBasedTypedCharSupport, Terminal
+from NVDAObjects.behaviors import KeyboardHandlerBasedTypedCharSupport
 from NVDAObjects.window import DisplayModelEditableText, DisplayModelLiveText
 import appModuleHandler
 from NVDAObjects.IAccessible import IAccessible
