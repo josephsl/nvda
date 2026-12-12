@@ -338,10 +338,7 @@ class AppModule(appModuleHandler.AppModule):
 				return
 		except AttributeError:
 			return
-		if (
-			not self._emojiPanelJustOpened
-			or obj.UIAAutomationId != "TEMPLATE_PART_ExpressionGroupedFullView"
-		):
+		if not self._emojiPanelJustOpened or obj.UIAAutomationId != "TEMPLATE_PART_ExpressionGroupedFullView":
 			speech.cancelSpeech()
 		self._emojiPanelJustOpened = False
 		# Don't forget to add "Microsoft Candidate UI" as something that should be suppressed.

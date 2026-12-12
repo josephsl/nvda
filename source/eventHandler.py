@@ -333,11 +333,7 @@ def executeEvent(
 		# More effective in Windows 10 Version 1903 and later.
 		from NVDAObjects.window import Window
 
-		if (
-			eventName == "nameChange"
-			and isinstance(obj, Window)
-			and obj.windowClassName == "#32769"
-		):
+		if eventName == "nameChange" and isinstance(obj, Window) and obj.windowClassName == "#32769":
 			import core
 
 			_virtualDesktopName = obj.name
